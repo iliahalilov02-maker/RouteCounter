@@ -1,0 +1,7 @@
+C:\Users\Velor\source\repos\BinaryComparer\RouteCounter\RouteCounter\bin\Debug\RouteCounter.exe.config
+C:\Users\Velor\source\repos\BinaryComparer\RouteCounter\RouteCounter\bin\Debug\RouteCounter.exe
+C:\Users\Velor\source\repos\BinaryComparer\RouteCounter\RouteCounter\bin\Debug\RouteCounter.pdb
+C:\Users\Velor\source\repos\BinaryComparer\RouteCounter\RouteCounter\obj\Debug\RouteCounter.csproj.AssemblyReference.cache
+C:\Users\Velor\source\repos\BinaryComparer\RouteCounter\RouteCounter\obj\Debug\RouteCounter.csproj.CoreCompileInputs.cache
+C:\Users\Velor\source\repos\BinaryComparer\RouteCounter\RouteCounter\obj\Debug\RouteCounter.exe
+C:\Users\Velor\source\repos\BinaryComparer\RouteCounter\RouteCounter\obj\Debug\RouteCounter.pdb
